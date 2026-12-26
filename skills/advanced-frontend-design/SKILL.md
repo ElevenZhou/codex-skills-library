@@ -22,6 +22,7 @@ Do not use for: critique-only requests (use `frontend-design-review`), comparing
 - `design-taste-frontend` (taste-skill): anti-slop rules and dials for landing pages, portfolios, redesigns; not for dashboards.
 - `playwright` / `playwright-interactive`: browser automation for the visual and interaction checks.
 - `local-image-generator`: still images for hero or map assets, only when a bitmap changes comprehension.
+- 无障碍实机审计用 `third-party-skills/a11y-debugging`（Chrome DevTools MCP，BSD-3-Clause）：焦点顺序、键盘路径、真实对比度、Lighthouse。没装该 MCP 就跳过，不要硬模拟。静态规则和静态扫描仍走 `references/states-and-a11y.md` 和 `scripts/verify_frontend.py`。
 
 ## Non-Negotiable Defaults
 
@@ -170,6 +171,7 @@ Keep the handoff concise and include:
 
 ## 变更记录 / Changelog
 
+- `2026.12.26`: 无障碍实机审计指向 `third-party-skills/a11y-debugging`（Chrome DevTools MCP，BSD-3-Clause）；静态检查不变。
 - `2026.12.26`: step 2 now defers to a project `DESIGN.md` when one exists, and points at the vendored `design-md-spec` and `extract-design-md` for creating one. Added numeric craft thresholds to quality-gate, adapted from Google's `gemini-frontend-design` (Apache-2.0); the skill itself is not vendored because it overlaps this one.
 - `2026.11.12`: added ui-vocabulary, motion-interaction, states-and-a11y, chinese-product-ui references; added `scripts/verify_frontend.py` (playwright when available, static fallback) and wired it into the verify step; encoded A/B-test composition lessons in quality-gate and operating-context routing in design-directions; added when-to-use and related-skill sections; clarified the system-font rule for CJK.
 - `2026.07.24`: initial version (design contract, free-first routing, anti-template audit, browser quality gate).

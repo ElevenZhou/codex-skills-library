@@ -11,8 +11,9 @@
 | --- | --- |
 | `design-md-spec` | DESIGN.md 格式规范 + 一份玻璃质感样例。来自 google-labs-code/design.md，把配色、字体、间距锁成跨会话的设计说明书 |
 | `extract-design-md` | 从源码或网址提取 DESIGN.md。来自 google-labs-code/stitch-skills，原文面向 Stitch，本库用法见该目录 README |
+| `a11y-debugging` | 用 Chrome DevTools MCP 做无障碍实机审计（焦点、键盘、对比度、Lighthouse）。来自 ChromeDevTools/chrome-devtools-mcp，BSD-3-Clause，需先装该 MCP |
 
-未收录但对照过：`gemini-frontend-design`（与 `advanced-frontend-design` 重叠，只吸收了数值门槛）、`enhance-prompt`（绑定 Stitch）、`modern-web-guidance`（Chrome 团队 CSS 指南，当参考不当技能）、`a11y-debugging`（需要 Chrome DevTools MCP，本机未装）。
+未收录但对照过：`gemini-frontend-design`（与 `advanced-frontend-design` 重叠，只吸收了数值门槛）、`enhance-prompt`（绑定 Stitch）、`modern-web-guidance`（Chrome 团队 CSS 指南，当参考不当技能）。
 
 ## 飞书 / Lark
 

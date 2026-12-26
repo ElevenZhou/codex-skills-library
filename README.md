@@ -222,7 +222,7 @@ ${CODEX_HOME:-$HOME/.codex}/skills
 
 ### 第三方技能镜像
 
-`third-party-skills/` 存放本机装的第三方技能（飞书 `lark-*` / `feishu-*`、Remotion、Hyperframes、`ui-ux-pro-max` 等 88 个），以及 2026-12-26 追加的两份谷歌官方设计资源（`design-md-spec`、`extract-design-md`，均 Apache-2.0），清单见 [`third-party-skills/INDEX.md`](third-party-skills/INDEX.md)。它们没有随包 LICENSE，**仅作本机备份，不进上面的技能目录，也不受 lint 和安装脚本约束**；使用时按需手动复制到对应 AI 的技能目录。
+`third-party-skills/` 存放本机装的第三方技能（飞书 `lark-*` / `feishu-*`、Remotion、Hyperframes、`ui-ux-pro-max` 等 88 个），以及 2026-12-26 追加的三份谷歌/Chrome 官方资源（`design-md-spec`、`extract-design-md` 为 Apache-2.0，`a11y-debugging` 为 BSD-3-Clause），清单见 [`third-party-skills/INDEX.md`](third-party-skills/INDEX.md)。它们没有随包 LICENSE，**仅作本机备份，不进上面的技能目录，也不受 lint 和安装脚本约束**；使用时按需手动复制到对应 AI 的技能目录。
 
 ## 别名与总调度
 
