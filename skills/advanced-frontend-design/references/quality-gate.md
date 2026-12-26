@@ -63,6 +63,18 @@ Evidence: `frontend-design-ab-test/comparison-report.md` (same Nightline task, a
 - **Score the structure separately from the finish.** A clean, coherent, familiar dashboard is a legitimate baseline; keep it in comparisons and do not sabotage it. It loses on structure and domain specificity, not on craft.
 - **State changes must be visible:** acknowledging, filtering, and dialog flows need an obvious before/after (status label, count, position change), verified in the browser rather than assumed from code.
 
+## Numeric Craft Thresholds
+
+Adapted from Google's `gemini-frontend-design` (Apache-2.0, not vendored; it overlaps this skill). These are defaults, overridden by an existing design system or a project `DESIGN.md`.
+
+- At most 2 font families. Use `font-variant-numeric: tabular-nums` instead of adding a third monospace face, unless the page is a code, documentation, or terminal tool.
+- At most 3 distinct body font-size steps below the hero (4 only for a requested dense dashboard or table). No text under 13px above the fold.
+- Hero-led pages: no more than about 25 words of supporting copy, one primary action, and no stat or metadata strip padding the bottom of the hero.
+- At most one primary button per content section. Mode, filter, and size choices use segmented controls, tabs, radios, or selects, not clusters of bordered buttons.
+- No decorative clutter: sections start with the heading (no eyebrow or kicker labels), no non-interactive chips or badges, no `01`/`02` heading prefixes unless the steps are a real sequence, no fake `LIVE` or `SCROLL` cues.
+- No cards nested inside cards. Group with whitespace, a 1px divider, or a surface tint.
+- Generated copy states what the product does. Cut filler words ("seamless", "elevate", "reimagined") and headings split with an italic line break. Keep the user's own wording verbatim.
+
 ## Evidence-Based Revision
 
 After the first screenshot pass:

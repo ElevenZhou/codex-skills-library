@@ -5,6 +5,15 @@
 > **未随包带 LICENSE，授权依据不明；仅作本机备份与同步。** 公开分发前必须逐个确认授权。这些技能**不受** `scripts/lint-skills.py` 约束，也不在 `scripts/install-skills.sh` 的默认安装范围。
 > 未收录：`autoglm-browser-agent`（约 160MB，含依赖与构建产物）。
 
+## 2026-12-26 追加（谷歌官方，Apache-2.0，已核许可证）
+
+| 技能 | 说明 |
+| --- | --- |
+| `design-md-spec` | DESIGN.md 格式规范 + 一份玻璃质感样例。来自 google-labs-code/design.md，把配色、字体、间距锁成跨会话的设计说明书 |
+| `extract-design-md` | 从源码或网址提取 DESIGN.md。来自 google-labs-code/stitch-skills，原文面向 Stitch，本库用法见该目录 README |
+
+未收录但对照过：`gemini-frontend-design`（与 `advanced-frontend-design` 重叠，只吸收了数值门槛）、`enhance-prompt`（绑定 Stitch）、`modern-web-guidance`（Chrome 团队 CSS 指南，当参考不当技能）、`a11y-debugging`（需要 Chrome DevTools MCP，本机未装）。
+
 ## 飞书 / Lark
 
 | 技能 | 说明 |

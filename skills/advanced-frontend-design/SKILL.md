@@ -64,6 +64,8 @@ Anti-template decisions: at least three common AI defaults this design rejects.
 
 For a new visual direction, read [design-directions.md](references/design-directions.md). Choose one direction and adapt it to the domain; do not copy it as a fixed theme. Name each layout pattern precisely using [ui-vocabulary.md](references/ui-vocabulary.md) so the spec leaves nothing to guesswork.
 
+**DESIGN.md 优先于会话内契约。** 项目根目录有 `DESIGN.md`（[design.md 规范](https://github.com/google-labs-code/design.md)，本库镜像在 `third-party-skills/design-md-spec/`）时，配色、字体、间距、圆角、动效以它的 token 为准，本步骤只补它没写的部分，不另起一套。没有这份文件、但有现成源码或一个要跟随的参考网站时，用 `third-party-skills/extract-design-md/` 提取一份，经人确认后落盘再继续。提取结果末尾的 Stitch 备注改写成「哪些 token 已确认、哪些是推断」。两者都没有时，才按上面的契约从零定。
+
 ### 3. Establish the System
 
 Define or extend tokens before styling isolated components:
@@ -168,5 +170,6 @@ Keep the handoff concise and include:
 
 ## 变更记录 / Changelog
 
+- `2026.12.26`: step 2 now defers to a project `DESIGN.md` when one exists, and points at the vendored `design-md-spec` and `extract-design-md` for creating one. Added numeric craft thresholds to quality-gate, adapted from Google's `gemini-frontend-design` (Apache-2.0); the skill itself is not vendored because it overlaps this one.
 - `2026.11.12`: added ui-vocabulary, motion-interaction, states-and-a11y, chinese-product-ui references; added `scripts/verify_frontend.py` (playwright when available, static fallback) and wired it into the verify step; encoded A/B-test composition lessons in quality-gate and operating-context routing in design-directions; added when-to-use and related-skill sections; clarified the system-font rule for CJK.
 - `2026.07.24`: initial version (design contract, free-first routing, anti-template audit, browser quality gate).
